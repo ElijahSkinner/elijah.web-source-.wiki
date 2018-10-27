@@ -8,13 +8,16 @@
 
     [https://git-scm.com/](https://git-scm.com/)
 
-* GitHub DeskTop
+* **GitHub DeskTop**
 
     [https://desktop.github.com/](https://desktop.github.com/)
 
 * Install SSH key on computer and record pub on user account on GitHub
-* Install Go
+
+* **Install Go**
+
     [https://golang.org/dl/](https://golang.org/dl/)
+
 * Install Hugo
 * Install NLM
 
