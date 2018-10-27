@@ -42,7 +42,7 @@ git pull --recurse-submodules
 * navigate to Documents/GitHub/ElijahSkinner/elijah.web-source-/
 * context menu (right click) Git Bash here
 
-Run `./deploy.sh "Your optional commit message"` to send changes to elijah.web-source-o and deploy to your active site on elijah.davsk.net.git
+Run `./deploy.sh "Your optional commit message"` to send changes to `elijah.web-source-` and deploy to your active site on `elijah.davsk.net.git`
 
 
 
