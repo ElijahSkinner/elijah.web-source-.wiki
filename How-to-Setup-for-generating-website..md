@@ -1,8 +1,13 @@
 # How to Setup for generating website
 ## Prerequisites
 * **NotePad++**
+
     [https://notepad-plus-plus.org/download/](https://notepad-plus-plus.org/download/)
-* Git
+
+* **Git**
+
+    [https://git-scm.com/](https://git-scm.com/)
+
 * GitHub DeskTop
 * Install SSH key on computer and record pub on user account on GitHub
 * Install Go
