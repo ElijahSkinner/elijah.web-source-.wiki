@@ -23,6 +23,10 @@
     [https://golang.org/dl/](https://golang.org/dl/)
 
 * Install Hugo
+
+    [https://github.com/gohugoio/hugo/releases](https://github.com/gohugoio/hugo/releases)
+    Choose the appropriate download for your system. For Windows: [https://github.com/gohugoio/hugo/releases/download/v0.49.2/hugo_extended_0.49.2_Windows-64bit.zip](https://github.com/gohugoio/hugo/releases/download/v0.49.2/hugo_extended_0.49.2_Windows-64bit.zip)
+
 * Install NLM
 
 ## Clone repositories
