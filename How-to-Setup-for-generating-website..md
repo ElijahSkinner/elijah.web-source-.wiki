@@ -1,6 +1,7 @@
 # How to Setup for generating website
 ## Prerequisites
-* NotePad++
+* **NotePad++**
+    [https://notepad-plus-plus.org/download/](https://notepad-plus-plus.org/download/)
 * Git
 * GitHub DeskTop
 * Install SSH key on computer and record pub on user account on GitHub
