@@ -32,6 +32,8 @@
     [https://github.com/gohugoio/hugo/releases](https://github.com/gohugoio/hugo/releases)
     Choose the appropriate download for your system.        For Windows: [https://github.com/gohugoio/hugo/releases/download/v0.49.2/hugo_extended_0.49.2_Windows-64bit.zip](https://github.com/gohugoio/hugo/releases/download/v0.49.2/hugo_extended_0.49.2_Windows-64bit.zip)
 
+Extract the zip file. Move `hugo.exe` to '~/Go/bin`
+
 * Install NLM
 
     [https://knowledge.autodesk.com/customer-service/network-license-administration/get-ready-network-license/download-    the-network-license-manager](https://knowledge.autodesk.com/customer-service/network-license-administration/get-ready-network-license/download-the-network-license-manager)
