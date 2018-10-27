@@ -29,7 +29,7 @@
 
 * Install NLM
 
-[https://knowledge.autodesk.com/customer-service/network-license-administration/get-ready-network-license/download-the-network-license-manager](https://knowledge.autodesk.com/customer-service/network-license-administration/get-ready-network-license/download-the-network-license-manager)
+    [https://knowledge.autodesk.com/customer-service/network-license-administration/get-ready-network-license/download-    the-network-license-manager](https://knowledge.autodesk.com/customer-service/network-license-administration/get-ready-network-license/download-the-network-license-manager)
 
 ## Clone repositories
 ``` bash
