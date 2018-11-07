@@ -6,7 +6,7 @@
 
 * **Git**
 
-[https://git-scm.com/](https://git-scm.com/)
+     [https://git-scm.com/](https://git-scm.com/)
 
      Use the following website to set up Git correctly.
 [https://www.google.com/url?q=https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup&sa=D&source=hangouts&ust=1541712805480000&usg=AFQjCNFkuHCyt3abwpaCMmioOVWiFX4mLw](https://www.google.com/url?q=https://git-scm.com/book/en/v2/Getting-Started-First-Time-Git-Setup&sa=D&source=hangouts&ust=1541712805480000&usg=AFQjCNFkuHCyt3abwpaCMmioOVWiFX4mLw)
