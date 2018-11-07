@@ -24,7 +24,8 @@
      I went with the [https://github.com/PowerShell/Win32-OpenSSH/releases/download/v7.7.2.0p1-Beta/OpenSSH-Win64.zip](https://github.com/PowerShell/Win32-OpenSSH/releases/download/v7.7.2.0p1-Beta/OpenSSH-Win64.zip), but it is beta. You may be able to find one better suited to your needs.
 
     You will have to open the SSH file whenever it is downloaded and click on 'ssh-keygen' and follow the steps the command prompt gives you.
-    For instructions on adding the SSH Key to your SSH Agent:
+    
+     For instructions on adding the SSH Key to your SSH Agent:
 [https://www.google.com/url?q=https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/%23adding-your-ssh-key-to-the-ssh-agent&sa=D&source=hangouts&ust=1541713805037000&usg=AFQjCNHsQ9O7wEh_e1ZVZ88gNk9Cy_W-Eg](https://www.google.com/url?q=https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/%23adding-your-ssh-key-to-the-ssh-agent&sa=D&source=hangouts&ust=1541713805037000&usg=AFQjCNHsQ9O7wEh_e1ZVZ88gNk9Cy_W-Eg)
 
 
