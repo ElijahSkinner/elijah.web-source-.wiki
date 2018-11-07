@@ -25,7 +25,11 @@
      I went with the [https://github.com/PowerShell/Win32-OpenSSH/releases/download/v7.7.2.0p1-Beta/OpenSSH-Win64.zip](https://github.com/PowerShell/Win32-OpenSSH/releases/download/v7.7.2.0p1-Beta/OpenSSH-Win64.zip), but it is beta. You may be able to find one better suited to your needs.
 
     You will have to open the SSH file whenever it is downloaded and click on 'ssh-keygen' and follow the steps the command prompt gives you.
-    
+
+
+ * If you are getting an licensing error and believe you have done everything right, visit this page for solutions. 
+
+[https://help.github.com/articles/error-permission-denied-publickey/](https://help.github.com/articles/error-permission-denied-publickey/)   
 
 * **Install Go**
 
