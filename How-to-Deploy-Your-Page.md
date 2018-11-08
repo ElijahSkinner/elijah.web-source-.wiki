@@ -1,1 +1,3 @@
-## How to Deploy Your Page
+1. GitBash `~/GitHub/elijah.web-source-`
+2. Run command `./deploy.sh`
+
