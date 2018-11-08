@@ -1,5 +1,5 @@
 # Edit your `config.toml` file
-* **Theme Design**
+* **Instructions for Theme Design**
 
     * For this specific theme you will go here: [https://github.com/kakawait/hugo-tranquilpeak-theme/blob/master/docs/user.md#author](https://github.com/kakawait/hugo-tranquilpeak-theme/blob/master/docs/user.md#author)
 
