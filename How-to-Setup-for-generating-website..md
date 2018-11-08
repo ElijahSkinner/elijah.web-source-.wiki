@@ -47,6 +47,9 @@ Extract the zip file. Move `hugo.exe` to '~/Go/bin`
     [https://knowledge.autodesk.com/customer-service/network-license-administration/get-ready-network-license/download-    the-network-license-manager](https://knowledge.autodesk.com/customer-service/network-license-administration/get-ready-network-license/download-the-network-license-manager)
 
 ## Clone repositories
+
+    Do the following in sequence.
+
 ``` bash
 cd Documents/GitHub/ElijahSkinner
 git clone git@github.com:ElijahSkinner/elijah.web-source-.git
